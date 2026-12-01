@@ -93,6 +93,8 @@
       var p = data && data.current;
       if (!p || !p.name) return;
       function set(id, text) { var el = document.getElementById(id); if (el) el.textContent = text || ''; }
+      var photo = document.getElementById('spotlight-photo');
+      if (photo && /^(https?:\/\/|images\/)/i.test(p.image || '')) { photo.src = p.image; photo.alt = p.image_alt || ''; photo.hidden = false; }
       set('spotlight-name', p.name);
       set('spotlight-city', p.city ? p.city + ', Ohio' : '');
       set('spotlight-summary', p.summary);
