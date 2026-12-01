@@ -238,6 +238,7 @@
 .spotlight[hidden] { display: none; }
 .spotlight-label { display: inline-block; margin: 0 0 -0.9rem; position: relative; z-index: 1; padding: 0.45rem 1.1rem; background: #2F6A49; color: #fff; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; border-radius: 999px; }
 .spotlight-label::before { content: "\2605\00a0\00a0"; color: #F2C14E; letter-spacing: 0; }
+.spotlight-label::after { content: "\00a0\2605"; color: #F2C14E; letter-spacing: 0; }
 .spotlight-card { max-width: 680px; margin: 0 auto; padding: 2.75rem 2rem 1.75rem; background: var(--warm-white); border: 1.5px solid var(--charcoal); border-top: 8px solid #2F6A49; border-radius: 2px; box-shadow: 8px 8px 0 #B9760F, 0 14px 34px rgba(42, 39, 36, 0.14); text-align: left; position: relative; overflow: hidden; }
 .spotlight-photo { display: block; max-width: none; width: calc(100% + 4rem); max-height: 280px; object-fit: cover; margin: -2.75rem -2rem 1.75rem; }
 .spotlight-photo[hidden] { display: none; }
