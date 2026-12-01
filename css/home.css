@@ -65,6 +65,9 @@
   margin-bottom: 4rem;
 }
 .door { background: rgba(250, 248, 245, 0.6); }
+.door-choice { display: none; margin: -2.5rem auto 4rem; }
+.door-choice:target { display: block; }
+.door-choice .doors { margin-bottom: 0; }
 .scroll-hint {
   display: flex;
   flex-direction: column;
