@@ -254,3 +254,4 @@
 .spotlight-links a:hover, .spotlight-links a:focus-visible { background: #2F6A49; border-color: #2F6A49; color: #fff; }
 .spotlight-links span { font-weight: 600; margin-left: 0.4rem; }
 .spotlight-foot { margin: 1.5rem 0 0; padding-top: 1rem; border-top: 1px solid var(--light-gray); font-size: 0.8rem; color: var(--text-gray); }
+.spotlight-foot a { color: var(--charcoal); font-weight: 600; white-space: nowrap; }
