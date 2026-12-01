@@ -80,3 +80,38 @@
   window.addEventListener('resize', request);
   request();
 })();
+
+
+// Program spotlight: shows the featured program from data/spotlight.json.
+// If the file cannot be loaded, the section simply stays hidden.
+(function () {
+  var section = document.getElementById('spotlight');
+  if (!section || !window.fetch) return;
+  fetch('data/spotlight.json', { cache: 'no-cache' })
+    .then(function (r) { return r.ok ? r.json() : Promise.reject(); })
+    .then(function (data) {
+      var p = data && data.current;
+      if (!p || !p.name) return;
+      function set(id, text) { var el = document.getElementById(id); if (el) el.textContent = text || ''; }
+      var photo = document.getElementById('spotlight-photo');
+      if (photo && /^(https?:\/\/|images\/)/i.test(p.image || '')) { photo.src = p.image; photo.alt = p.image_alt || ''; photo.hidden = false; }
+      set('spotlight-name', p.name);
+      set('spotlight-city', p.city ? p.city + ', Ohio' : '');
+      set('spotlight-summary', p.summary);
+      set('spotlight-note', p.note);
+      var list = document.getElementById('spotlight-offers');
+      (p.offers || []).forEach(function (o) {
+        var li = document.createElement('li'); li.textContent = o; list.appendChild(li);
+      });
+      var site = document.getElementById('spotlight-site');
+      if (/^https?:\/\//i.test(p.url || '')) site.href = p.url; else site.hidden = true;
+      document.getElementById('spotlight-map').href = 'map.html?q=' + encodeURIComponent(p.name);
+      set('spotlight-phone', p.phone ? 'Call ' + p.phone : '');
+      if (p.featured) {
+        var d = new Date(p.featured + 'T12:00:00');
+        if (!isNaN(d)) set('spotlight-foot', 'Featured ' + d.toLocaleDateString('en-US', { month: 'long', day: 'numeric' }) + '. Details come from the program\u2019s own website. Please call to check before you visit.');
+      }
+      section.hidden = false;
+    })
+    .catch(function () {});
+})();
