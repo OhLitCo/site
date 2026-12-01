@@ -101,12 +101,10 @@ function safeUrl(u){return /^https?:\/\//i.test(u||'') ? u : '';}
 function telHref(p){return 'tel:+1'+String(p).replace(/\D/g,'').replace(/^1/,'');}
 
 const map = L.map('map', {zoomControl:true, scrollWheelZoom:true}).setView([40.25,-82.8], 7);
-const ATTR = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>';
-const street = L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {maxZoom:19, subdomains:'abcd', attribution:ATTR});
-const light  = L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {maxZoom:19, subdomains:'abcd', attribution:ATTR});
+const street = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom:19, attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'});
 const aerial = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {maxZoom:18, attribution:'Tiles &copy; Esri, Maxar, Earthstar Geographics'});
 street.addTo(map);
-L.control.layers({'Streets and highways':street, 'Light':light, 'Satellite':aerial}, null, {position:'topright', collapsed:true}).addTo(map);
+L.control.layers({'Streets and highways':street, 'Satellite':aerial}, null, {position:'topright', collapsed:true}).addTo(map);
 
 const cluster = L.markerClusterGroup({
   showCoverageOnHover:false, maxClusterRadius:42, spiderfyOnMaxZoom:true,
