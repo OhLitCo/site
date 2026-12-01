@@ -43,6 +43,8 @@ a{color:var(--blue)}
 .item .nm{font-family:'Lora',Georgia,serif;font-weight:600;font-size:.98rem;line-height:1.3}
 .item .sub{font-size:.85rem;color:var(--ink-soft);margin-top:2px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 .item .dot{width:9px;height:9px;border-radius:50%;flex:none}
+.item a.site{color:var(--blue);text-decoration:none;word-break:break-all}
+.item a.site:hover{text-decoration:underline}
 .item .nopin{font-size:.75rem;color:var(--mid-gray);font-style:italic}
 .empty{padding:24px 16px;color:var(--ink-soft)}
 #map{flex:1;min-width:0;background:#e9e6df}
@@ -163,7 +165,8 @@ function refresh(){
     const li = document.createElement('li');
     li.className = 'item'+(selected===d.i?' active':'');
     li.tabIndex = 0; li.dataset.i = d.i;
-    li.innerHTML = '<div class="nm">'+esc(d.n)+'</div><div class="sub">'+esc(d.c)+(d.p?' &middot; '+esc(d.p):'')+(d.la==null?' <span class="nopin">(no map pin yet)</span>':'')+'</div>';
+    li.innerHTML = '<div class="nm">'+esc(d.n)+'</div><div class="sub">'+esc(d.c)+(d.p?' &middot; '+esc(d.p):'')+(d.la==null?' <span class="nopin">(no map pin yet)</span>':'')+'</div>'+(safeUrl(d.w)?'<div class="sub"><a class="site" href="'+esc(safeUrl(d.w))+'" target="_blank" rel="noopener">'+esc(host(d.w))+'</a></div>':'');
+    const wl = li.querySelector('a.site'); if(wl) wl.addEventListener('click', e => e.stopPropagation());
     const go = () => choose(d);
     li.onclick = go;
     li.onkeydown = e => { if(e.key==='Enter'||e.key===' '){ e.preventDefault(); go(); } };
