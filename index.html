@@ -35,6 +35,7 @@
       <a href="about.html" class="nav-link">About</a>
       <a href="connect.html" class="nav-link">Connect</a>
       <a href="resources.html" class="nav-link">Resources</a>
+      <a href="map.html" class="nav-link">Map</a>
       <a href="advocacy.html" class="nav-link">Advocacy</a>
     </div>
     <a href="join.html" class="nav-join">Join us</a>
@@ -61,7 +62,15 @@
       <p class="doors-label">Looking for resources? Choose the one that fits you.</p>
       <div class="doors">
         <a class="door" href="resources.html#educators">I help adults learn</a>
-        <a class="door" href="resources.html#learners">I am learning</a>
+        <a class="door" href="#learning-choice">I am learning</a>
+      </div>
+      <!-- Opens when "I am learning" is chosen (CSS :target, so it works without JavaScript) -->
+      <div class="door-choice" id="learning-choice">
+        <p class="doors-label">What are you looking for?</p>
+        <div class="doors">
+          <a class="door" href="map.html">A program near me</a>
+          <a class="door" href="resources.html#learners">Learning resources</a>
+        </div>
       </div>
       <div class="scroll-hint" aria-hidden="true">
         <span>Learn more</span>
