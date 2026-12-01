@@ -232,3 +232,18 @@
   text-shadow: 0 0 14px rgba(247, 243, 238, 0.85);
   text-align: center;
 }
+
+/* ===== PROGRAM SPOTLIGHT ===== */
+.spotlight { padding: 3rem 1.5rem 1rem; text-align: center; }
+.spotlight[hidden] { display: none; }
+.spotlight-label { font-size: 0.7rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--text-gray); margin: 0 0 1.25rem; }
+.spotlight-card { max-width: 640px; margin: 0 auto; padding: 2rem 1.75rem; background: rgba(250, 248, 245, 0.82); border: 1.5px solid var(--charcoal); border-radius: 2px; text-align: left; }
+.spotlight-name { font-family: 'Lora', Georgia, serif; font-weight: 600; font-size: 1.6rem; margin: 0 0 0.2rem; }
+.spotlight-city { margin: 0 0 1rem; color: var(--text-gray); font-size: 0.95rem; }
+.spotlight-summary { margin: 0 0 0.9rem; line-height: 1.55; }
+.spotlight-offers { margin: 0 0 1rem; padding-left: 1.2rem; line-height: 1.5; }
+.spotlight-offers li { margin-bottom: 0.3rem; }
+.spotlight-note { margin: 0 0 1.1rem; font-style: italic; color: var(--text-gray); }
+.spotlight-links { display: flex; flex-wrap: wrap; gap: 0.6rem 1.4rem; align-items: center; margin: 0; font-size: 0.95rem; }
+.spotlight-links a { color: var(--charcoal); font-weight: 600; }
+.spotlight-foot { margin: 1.25rem 0 0; font-size: 0.8rem; color: var(--text-gray); }

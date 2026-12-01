@@ -1,0 +1,288 @@
+{
+ "updated": "2026-12-01",
+ "how_it_works": "current is the program on the home page now. queue is the order for the next spotlights: the first seven are Christy's picks, then the rest of the Aspire list. skip lists programs that should never be featured. history is filled in as spotlights rotate off.",
+ "current": {
+  "name": "Great Oaks Aspire",
+  "city": "Cincinnati",
+  "summary": "Great Oaks Aspire helps adults in Cincinnati finish a high school equivalency or build their English, so they can move on to college, job training, or a better job.",
+  "offers": [
+   "High school equivalency prep, for the GED or HiSET",
+   "English classes for adults (ESOL), with speaking, reading, listening, and writing practice"
+  ],
+  "note": "Not sure where to start? Call and ask about cost, schedules, and how to enroll.",
+  "phone": "(513) 612-6353",
+  "url": "https://adults.greatoaks.com/aspire",
+  "featured": "2026-12-01"
+ },
+ "queue": [
+  {
+   "name": "Columbus City Schools - Aspire",
+   "city": "Columbus",
+   "phone": "(614) 365-6000",
+   "url": "http://www.ccsoh.us/ace"
+  },
+  {
+   "name": "Delaware Area Career Center",
+   "city": "Delaware",
+   "phone": "(740) 203-2267",
+   "url": "https://www.delawareareacc.org/o/adult-ed/page/aspire-ged-esol"
+  },
+  {
+   "name": "Polaris Career Center",
+   "city": "Middleburg Heights",
+   "phone": "(440) 891-7757",
+   "url": "https://www.polaris.edu/o/pcc/page/adult-education"
+  },
+  {
+   "name": "Lorain County Community College",
+   "city": "Elyria",
+   "phone": "(440) 366-4530",
+   "url": "http://www.lorainccc.edu/aspire"
+  },
+  {
+   "name": "UC Aspire",
+   "city": "Cincinnati",
+   "phone": "(513) 556-9197",
+   "url": "https://www.skills.uc.edu/educational-advancement/uc-aspire.html"
+  },
+  {
+   "name": "Ohio University",
+   "city": "Athens",
+   "phone": "(740) 797-1405",
+   "url": "https://www.ohio.edu/education/literacy-center/aspire"
+  },
+  {
+   "name": "Upper Valley Career Center Aspire",
+   "city": "Piqua",
+   "phone": "(937) 778-1980",
+   "url": "https://www.uppervalleycc.org/o/adult-division/page/aspire-program"
+  },
+  {
+   "name": "Project Learn of Summit County",
+   "city": "Akron",
+   "phone": "(330) 434-9461",
+   "url": "http://www.projectlearnsummit.org/"
+  },
+  {
+   "name": "Four County Career Center",
+   "city": "Archbold",
+   "phone": "(419) 267-2242",
+   "url": "https://www.fourcounty.net/AspireGEDESOLAE.aspx"
+  },
+  {
+   "name": "Ashland Aspire",
+   "city": "Ashland",
+   "phone": "(419) 289-3313",
+   "url": "https://www.acwhcc.org/o/ae/page/adult-diploma-program"
+  },
+  {
+   "name": "Tri-C Ohio Options-Cuyahoga Valley Career Center",
+   "city": "Brecksville",
+   "phone": "(216) 987-2135",
+   "url": "https://www.tri-c.edu/ohio-options-for-adults/index.html"
+  },
+  {
+   "name": "Aspire",
+   "city": "Cincinnati",
+   "phone": "(513) 363-6100",
+   "url": "https://www.cps-k12.org/Page/711"
+  },
+  {
+   "name": "MVCTC Aspire Program",
+   "city": "Clayton",
+   "phone": "(937) 838-6297",
+   "url": "http://www.mvctc.com/ae"
+  },
+  {
+   "name": "ESOL class- Fulton Library- Aspire Greater Cleveland",
+   "city": "Cleveland",
+   "phone": "(833) 277-4732",
+   "url": "https://cuyahogalibrary.org/services/adult-education/aspire-greater-cleveland"
+  },
+  {
+   "name": "Neighborhood Centers Association's Aspire Adult Education …",
+   "city": "Cleveland",
+   "phone": "(216) 727-3825",
+   "url": "https://www.gcnca.org/aspire/"
+  },
+  {
+   "name": "Columbus Literacy Council",
+   "city": "Columbus",
+   "phone": "(614) 282-7661",
+   "url": "https://www.clcworks.org/"
+  },
+  {
+   "name": "Vanguard Sentinel Aspire at Fostoria Learning Center",
+   "city": "Fostoria",
+   "phone": "(419) 334-6901",
+   "url": "http://www.vscc.k12.oh.us/aspire/"
+  },
+  {
+   "name": "Eastland-Fairfield Career & Technical Schools Aspire Program",
+   "city": "Groveport",
+   "phone": "(614) 836-4541",
+   "url": "https://www.eastlandfairfield.com/o/aw/page/aspire-programs"
+  },
+  {
+   "name": "Butler County ESC Aspire",
+   "city": "Hamilton",
+   "phone": "(513) 894-0301",
+   "url": "https://sites.google.com/view/hamiltoncityaspire/home"
+  },
+  {
+   "name": "Tri-C Ohio Options -Eastern Campus",
+   "city": "Highland Hills",
+   "phone": "(216) 987-2135",
+   "url": "http://www.tri-c.edu/Aspire"
+  },
+  {
+   "name": "Southern State Commumity College - Central",
+   "city": "Hillsboro",
+   "phone": "(937) 393-3431",
+   "url": "https://www.sscc.edu/specialized/aoc.shtml"
+  },
+  {
+   "name": "Jackson Aspire",
+   "city": "Jackson",
+   "phone": "(740) 289-2282",
+   "url": "http://www.pikectc.org/ABLE.aspx"
+  },
+  {
+   "name": "Warren County Career Center Aspire",
+   "city": "Lebanon",
+   "phone": "(513) 695-2987",
+   "url": "https://mywcccorg-25-us-east1-01.preview.finalsitecdn.com/adult-education/aspire"
+  },
+  {
+   "name": "Apollo Career Center - Aspire Program",
+   "city": "Lima",
+   "phone": "(419) 998-2956",
+   "url": "https://www.apollocareercenter.com/adult-education/courses/aspire/"
+  },
+  {
+   "name": "Lima Adult Learning Center",
+   "city": "Lima",
+   "phone": "(419) 996-3082",
+   "url": "http://www.limaliteracy.net/"
+  },
+  {
+   "name": "Eastern Gateway Community College Aspire - Columbiana …",
+   "city": "Lisbon",
+   "phone": "(740) 996-4111",
+   "url": "https://egcc.edu/academics/general-information/aspire/"
+  },
+  {
+   "name": "Washington County Career Center Aspire",
+   "city": "Marietta",
+   "phone": "(740) 885-5990",
+   "url": "https://www.thecareercenter.net/aspire"
+  },
+  {
+   "name": "Aspire - McArthur",
+   "city": "Mcarthur",
+   "phone": "(740) 596-9861",
+   "url": "https://buckeyehills.net/wp-content/uploads/2025/09/Aspire-Flyer.pdf"
+  },
+  {
+   "name": "Aspire",
+   "city": "Mcconnelsville",
+   "phone": "(800) 350-1242",
+   "url": "https://adulted.mideastctc.org/"
+  },
+  {
+   "name": "Athens County Job & Family Services Aspire Program",
+   "city": "Nelsonville",
+   "phone": "(740) 677-4266",
+   "url": "https://jfs.athensoh.org/the_work_station/index.php"
+  },
+  {
+   "name": "Scioto County ASPIRE",
+   "city": "New Boston",
+   "phone": "(740) 354-0212",
+   "url": "http://scoesc.org/"
+  },
+  {
+   "name": "EHOVE/Norwalk City Schools Aspire",
+   "city": "Norwalk",
+   "phone": "(419) 660-1825",
+   "url": "http://www.ehove.net/"
+  },
+  {
+   "name": "Auburn Career Center Adult Education Programs",
+   "city": "Painesville",
+   "phone": "(440) 357-7542",
+   "url": "https://www.auburncc.org/"
+  },
+  {
+   "name": "Owens College and Career Readiness Center",
+   "city": "Perrysburg",
+   "phone": "(567) 661-7479",
+   "url": "http://www.owens.edu/ccr"
+  },
+  {
+   "name": "Owens Community College",
+   "city": "Perrysburg",
+   "phone": "(567) 661-2227",
+   "url": "https://www.owens.edu/ccr/"
+  },
+  {
+   "name": "ASPIRE (HSE/GED, Transition to Post-Secondary)",
+   "city": "Ravenna",
+   "phone": "(330) 235-0020",
+   "url": "https://www.mwood.cc/workforce-development/aspire-ged-esol/ged/"
+  },
+  {
+   "name": "Maplewood Career Center Adult Diploma Program",
+   "city": "Ravenna",
+   "phone": "(330) 296-2892",
+   "url": "https://www.mwood.cc/workforce-development/programs/"
+  },
+  {
+   "name": "The Portage County Literacy Coalition",
+   "city": "Ravenna",
+   "phone": "(330) 235-0020",
+   "url": "https://www.mwood.cc/workforce-development/aspire-ged-esol/pclc/"
+  },
+  {
+   "name": "Gallia-Jackson-Vinton JVSD",
+   "city": "Rio Grande",
+   "phone": "(740) 245-5334",
+   "url": "https://www.buckeyehills.net/home-2/adult-education/student-resources/adult-basic-literacy-education-able/"
+  },
+  {
+   "name": "Sandusky Aspire (Formerly Sandusky ABLE/GED)",
+   "city": "Sandusky",
+   "phone": "(419) 984-1135",
+   "url": "http://sanduskycareercenter.org/"
+  },
+  {
+   "name": "Wayne County Schools Career Center",
+   "city": "Smithville",
+   "phone": "(330) 988-1007",
+   "url": "http://www.wayne-jvs.k12.oh.us/node/3733"
+  },
+  {
+   "name": "Springfield City School District Adult Education/GED/ESOL",
+   "city": "Springfield",
+   "phone": "(937) 505-4355",
+   "url": "https://www.scsdoh.org/page/educational-programs"
+  },
+  {
+   "name": "Mid-East CTC Aspire - Monroe County",
+   "city": "Woodsfield",
+   "phone": "(740) 454-7242",
+   "url": "https://care.mideastctc.org/"
+  },
+  {
+   "name": "Mid-East CTC Aspire - Morgan County",
+   "city": "Zanesville",
+   "phone": "(740) 454-7242",
+   "url": "https://www.mideastctc.org/"
+  }
+ ],
+ "skip": [
+  "Marion Technical College Aspire Program (MTC Aspire)",
+  "Academy for Urban Scholars"
+ ],
+ "history": []
+}

@@ -197,6 +197,7 @@ qEl.addEventListener('input', refresh);
 inview.addEventListener('change', refresh);
 map.on('moveend', () => { if(inview.checked) refresh(); });
 
+try{ const q0=new URLSearchParams(location.search).get('q'); if(q0) qEl.value=q0; }catch(e){}
 refresh();
 const pts = DATA.filter(d => d.la != null).map(d => [d.la,d.lo]);
 if(pts.length) map.fitBounds(pts, {padding:[30,30]});
