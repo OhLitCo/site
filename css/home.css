@@ -234,18 +234,23 @@
 }
 
 /* ===== PROGRAM SPOTLIGHT ===== */
-.spotlight { padding: 3rem 1.5rem 1rem; text-align: center; }
+.spotlight { padding: 4rem 1.5rem 2rem; text-align: center; }
 .spotlight[hidden] { display: none; }
-.spotlight-label { font-size: 0.7rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--text-gray); margin: 0 0 1.25rem; }
-.spotlight-card { max-width: 640px; margin: 0 auto; padding: 2rem 1.75rem; background: var(--warm-white); border: 1.5px solid var(--charcoal); border-radius: 2px; box-shadow: 0 0 0 10px var(--cream), 0 10px 30px rgba(42, 39, 36, 0.12); text-align: left; position: relative; }
-.spotlight-photo { display: block; width: 100%; max-height: 260px; object-fit: cover; margin: -2rem -1.75rem 1.5rem; width: calc(100% + 3.5rem); max-width: none; }
+.spotlight-label { display: inline-block; margin: 0 0 -0.9rem; position: relative; z-index: 1; padding: 0.45rem 1.1rem; background: #2F6A49; color: #fff; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; border-radius: 999px; }
+.spotlight-label::before { content: "\2605\00a0\00a0"; color: #F2C14E; letter-spacing: 0; }
+.spotlight-card { max-width: 680px; margin: 0 auto; padding: 2.75rem 2rem 1.75rem; background: var(--warm-white); border: 1.5px solid var(--charcoal); border-top: 8px solid #2F6A49; border-radius: 2px; box-shadow: 8px 8px 0 #B9760F, 0 14px 34px rgba(42, 39, 36, 0.14); text-align: left; position: relative; overflow: hidden; }
+.spotlight-photo { display: block; max-width: none; width: calc(100% + 4rem); max-height: 280px; object-fit: cover; margin: -2.75rem -2rem 1.75rem; }
 .spotlight-photo[hidden] { display: none; }
-.spotlight-name { font-family: 'Lora', Georgia, serif; font-weight: 600; font-size: 1.6rem; margin: 0 0 0.2rem; }
-.spotlight-city { margin: 0 0 1rem; color: var(--text-gray); font-size: 0.95rem; }
-.spotlight-summary { margin: 0 0 0.9rem; line-height: 1.55; }
-.spotlight-offers { margin: 0 0 1rem; padding-left: 1.2rem; line-height: 1.5; }
-.spotlight-offers li { margin-bottom: 0.3rem; }
-.spotlight-note { margin: 0 0 1.1rem; font-style: italic; color: var(--text-gray); }
-.spotlight-links { display: flex; flex-wrap: wrap; gap: 0.6rem 1.4rem; align-items: center; margin: 0; font-size: 0.95rem; }
-.spotlight-links a { color: var(--charcoal); font-weight: 600; }
-.spotlight-foot { margin: 1.25rem 0 0; font-size: 0.8rem; color: var(--text-gray); }
+.spotlight-name { font-family: 'Lora', Georgia, serif; font-weight: 600; font-size: clamp(1.9rem, 5vw, 2.5rem); line-height: 1.15; margin: 0 0 0.35rem; }
+.spotlight-city { margin: 0 0 1.25rem; color: #2F6A49; font-weight: 600; font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase; }
+.spotlight-summary { margin: 0 0 1.1rem; font-size: 1.15rem; line-height: 1.55; }
+.spotlight-offers { list-style: none; margin: 0 0 1.25rem; padding: 0; display: grid; gap: 0.6rem; }
+.spotlight-offers li { position: relative; padding: 0.7rem 0.9rem 0.7rem 2.6rem; background: rgba(47, 106, 73, 0.08); border-radius: 2px; line-height: 1.45; }
+.spotlight-offers li::before { content: "\2713"; position: absolute; left: 0.9rem; top: 0.62rem; width: 1.3rem; height: 1.3rem; border-radius: 50%; background: #2F6A49; color: #fff; font-size: 0.8rem; line-height: 1.3rem; text-align: center; }
+.spotlight-note { margin: 0 0 1.4rem; font-style: italic; color: var(--text-gray); }
+.spotlight-links { display: flex; flex-wrap: wrap; gap: 0.7rem; align-items: center; margin: 0; }
+.spotlight-links a { display: inline-block; padding: 0.7rem 1.2rem; border: 1.5px solid var(--charcoal); border-radius: 2px; color: var(--charcoal); font-weight: 600; text-decoration: none; transition: background 0.2s ease, color 0.2s ease; }
+.spotlight-links a:first-child { background: var(--charcoal); color: var(--cream); }
+.spotlight-links a:hover, .spotlight-links a:focus-visible { background: #2F6A49; border-color: #2F6A49; color: #fff; }
+.spotlight-links span { font-weight: 600; margin-left: 0.4rem; }
+.spotlight-foot { margin: 1.5rem 0 0; padding-top: 1rem; border-top: 1px solid var(--light-gray); font-size: 0.8rem; color: var(--text-gray); }
