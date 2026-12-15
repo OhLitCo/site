@@ -1,26 +1,21 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-15",
  "how_it_works": "current is the program on the home page now. queue is the order for the next spotlights: the first seven are Christy's picks, then the rest of the Aspire list. skip lists programs that should never be featured. history is filled in as spotlights rotate off.",
  "current": {
-  "name": "Great Oaks Aspire",
-  "city": "Cincinnati",
-  "summary": "Great Oaks Aspire helps adults in Cincinnati finish a high school equivalency or build their English, so they can move on to college, job training, or a better job.",
+  "name": "Columbus City Schools Adult and Community Education",
+  "city": "Columbus",
+  "summary": "Adult and Community Education in Columbus offers classes for adults who want to earn a high school credential or learn English. The program also has career training for people ready to take the next step at work.",
   "offers": [
-   "High school equivalency prep, for the GED or HiSET",
-   "English classes for adults (ESOL), with speaking, reading, listening, and writing practice"
+   "High school diploma options and GED prep",
+   "English classes for adults (ESOL)",
+   "Career training, such as practical nursing and HVACR"
   ],
-  "note": "Not sure where to start? Call and ask about cost, schedules, and how to enroll.",
-  "phone": "(513) 612-6353",
-  "url": "https://adults.greatoaks.com/aspire",
-  "featured": "2026-12-01"
+  "note": "Call the Aspire line to ask about cost, class times, and how to sign up.",
+  "phone": "(380) 997-7633",
+  "url": "http://www.ccsoh.us/ace",
+  "featured": "2026-12-15"
  },
  "queue": [
-  {
-   "name": "Columbus City Schools - Aspire",
-   "city": "Columbus",
-   "phone": "(614) 365-6000",
-   "url": "http://www.ccsoh.us/ace"
-  },
   {
    "name": "Delaware Area Career Center",
    "city": "Delaware",
@@ -284,5 +279,13 @@
   "Marion Technical College Aspire Program (MTC Aspire)",
   "Academy for Urban Scholars"
  ],
- "history": []
+ "history": [
+  {
+   "name": "Great Oaks Aspire",
+   "city": "Cincinnati",
+   "url": "https://adults.greatoaks.com/aspire",
+   "featured": "2026-12-01",
+   "ended": "2026-12-15"
+  }
+ ]
 }
